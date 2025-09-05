@@ -1,7 +1,6 @@
 const calcularMDC = require('./desafio1mdc');
 
 describe('Testes para a função calcularMDC', () => {
-
     test('deve retornar o MDC correto para 48 e 18', () => {
         expect(calcularMDC(48, 18)).toBe(6);
     });

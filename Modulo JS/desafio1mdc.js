@@ -10,3 +10,5 @@ function calcularMDC(a, b) {
 }
 
 console.log("MDC entre 48 e 18:", calcularMDC(48, 18));
+
+module.exports = calcularMDC;
